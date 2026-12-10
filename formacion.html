@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio digital de Hazel Elizabeth Barahona García.">
+  <title>Formación | Portafolio Digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="brand">Hazel<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-link ">Sobre mí</a>
+      <a href="formacion.html" class="nav-link active">Formación</a>
+      <a href="practicas.html" class="nav-link ">Prácticas</a>
+      <a href="servicios.html" class="nav-link ">Servicios</a>
+      <a href="contacto.html" class="nav-link nav-cta ">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-heading"><div class="container"><h1>Formación académica</h1>
+    <div class="back-row"><a class="back-link back-button" href="index.html"><span class="back-arrow">←</span> Regresar</a></div>
+  </div></section>
+  <section class="section"><div class="container grid-3">
+    <article class="card"><span class="card-kicker">Educación media</span><h3>Bachiller Técnico Vocacional en Electrónica</h3><p><strong>Instituto Nacional de Apopa</strong></p><p>Formación técnica orientada a fundamentos de electrónica, análisis lógico, resolución de problemas y trabajo práctico en laboratorio.</p></article>
+    <article class="card"><span class="card-kicker">Curso complementario</span><h3>Marketing Digital con IA</h3><p><strong>Formación práctica</strong></p><p>Uso de herramientas de inteligencia artificial aplicadas a la creación de contenido, diseño digital básico y estrategias de comunicación.</p></article>
+    <article class="card"><span class="card-kicker">Curso complementario</span><h3>Inmersión: Inteligencia Artificial en la Práctica</h3><p><strong>Formación práctica</strong></p><p>Aplicación práctica de asistentes de IA para productividad, redacción, organización de tareas y apoyo en flujos de trabajo digitales.</p></article>
+  </div></section>
+</main>
+<footer class="footer"><div class="container"><p>© <span id="year"></span> Hazel Elizabeth Barahona García — Portafolio Digital</p></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

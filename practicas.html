@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio digital de Hazel Elizabeth Barahona García.">
+  <title>Prácticas | Portafolio Digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="brand">Hazel<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-link ">Sobre mí</a>
+      <a href="formacion.html" class="nav-link ">Formación</a>
+      <a href="practicas.html" class="nav-link active">Prácticas</a>
+      <a href="servicios.html" class="nav-link ">Servicios</a>
+      <a href="contacto.html" class="nav-link nav-cta ">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-heading"><div class="container"><h1>Prácticas y proyectos</h1>
+    <div class="back-row"><a class="back-link back-button" href="index.html"><span class="back-arrow">←</span> Regresar</a></div>
+  </div></section>
+  <section class="section"><div class="container">
+    <div class="filter-bar" role="group" aria-label="Filtrar prácticas por área">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="ia">Marketing e IA</button>
+      <button class="filter-btn" data-filter="electronica">Electrónica</button>
+      <button class="filter-btn" data-filter="ofimatica">Diseño y ofimática</button>
+    </div>
+    <div class="projects-grid">
+      <article class="card project-card" data-category="ia"><span class="card-kicker">Marketing Digital con IA</span><h3>Plan de contenido con prompts de IA</h3><p>Elaboración de calendario de publicaciones y textos publicitarios utilizando herramientas de inteligencia artificial generativa como apoyo creativo.</p></article>
+      <article class="card project-card" data-category="ia"><span class="card-kicker">Inmersión IA en la práctica</span><h3>Flujo de productividad con asistentes de IA</h3><p>Práctica de redacción estructurada, resumen de documentos y organización de tareas académicas mediante instrucciones claras (prompting).</p></article>
+      <article class="card project-card" data-category="electronica"><span class="card-kicker">Bachillerato en Electrónica</span><h3>Prácticas básicas de circuitos</h3><p>Montaje y comprobación de circuitos eléctricos básicos en protoboard, lectura de componentes y verificación de continuidad.</p></article>
+      <article class="card project-card" data-category="ofimatica"><span class="card-kicker">Diseño y edición</span><h3>Piezas visuales y video corto</h3><p>Diseño de presentaciones y material gráfico básico en Canva, junto con edición de clips cortos en CapCut para entregas de curso.</p></article>
+    </div>
+  </div></section>
+</main>
+<footer class="footer"><div class="container"><p>© <span id="year"></span> Hazel Elizabeth Barahona García — Portafolio Digital</p></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

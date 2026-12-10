@@ -1,0 +1,23 @@
+PORTAFOLIO DIGITAL — HAZEL ELIZABETH BARAHONA GARCÍA
+
+Archivos:
+- index.html: página Sobre mí (inicio)
+- formacion.html: Formación académica
+- practicas.html: Prácticas y proyectos con filtros
+- servicios.html: Servicios y áreas de apoyo
+- contacto.html: Información de contacto y referencias
+- styles.css: estilos compartidos
+- script.js: navegación móvil, filtros, botones para copiar y flecha de regreso
+- assets/perfil-placeholder.svg: imagen provisional del perfil
+
+PARA AGREGAR TU FOTOGRAFÍA:
+Reemplaza assets/perfil-placeholder.svg por tu fotografía y actualiza la ruta de la imagen en index.html:
+<img src="assets/perfil-placeholder.svg" ...>
+Por ejemplo, si guardas tu foto como assets/hazel-perfil.jpg, cambia la ruta a:
+<img src="assets/hazel-perfil.jpg" ...>
+
+PUBLICACIÓN EN GITHUB PAGES:
+Sube todos los archivos y carpetas manteniendo esta estructura. En la configuración de GitHub Pages selecciona la rama y la carpeta raíz (/(root)). El archivo inicial debe llamarse index.html.
+
+NOTA:
+Los datos de contacto y referencias se conservaron según los archivos recibidos. La sección Servicios se presenta como áreas de apoyo basadas en las herramientas y conocimientos indicados en el portafolio, no como experiencia laboral previa.
